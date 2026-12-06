@@ -1,0 +1,20 @@
+{
+  "name": "projem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Doğa temalı çocuk animasyonları (Remotion)",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render OrmandaBirGun out/ormanda-bir-gun.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "typescript": "^7.0.2"
+  }
+}
